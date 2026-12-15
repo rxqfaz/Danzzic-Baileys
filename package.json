@@ -1,11 +1,11 @@
 {
-  "name": "baileys-monorepo",
+  "name": "danzzic-baileys",
   "private": true,
   "type": "module",
-  "description": "Monorepo for the Baileys WhatsApp Web library and its WebAssembly bridge",
-  "homepage": "https://github.com/WhiskeySockets/Baileys/",
+  "description": "Danzzic Baileys - An independently maintained fork of the Baileys WhatsApp Web library",
+  "homepage": "https://github.com/rxqfaz/Danzzic-Baileys",
   "repository": {
-    "url": "git@github.com:WhiskeySockets/Baileys.git"
+    "url": "git@github.com:rxqfaz/Danzzic-Baileys.git"
   },
   "license": "MIT",
   "scripts": {

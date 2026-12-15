@@ -2,7 +2,7 @@
   "name": "baileys",
   "type": "module",
   "version": "7.2.2",
-  "description": "TypeScript library for the WhatsApp Web API, actively maintained by WhiskeySockets. Docs: https://baileys.wiki",
+  "description": "Danzzic Baileys - Independently maintained fork of the Baileys WhatsApp Web API library.",
   "keywords": [
     "baileys",
     "whatsapp",
@@ -12,10 +12,10 @@
     "signal-protocol",
     "automation"
   ],
-  "homepage": "https://baileys.wiki",
+  "homepage": "https://github.com/rxqfaz/Danzzic-Baileys",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/WhiskeySockets/Baileys.git",
+    "url": "git+https://github.com/rxqfaz/Danzzic-Baileys.git",
     "directory": "packages/baileys"
   },
   "funding": [
@@ -24,7 +24,7 @@
     "https://github.com/sponsors/vinikjkkj"
   ],
   "license": "MIT",
-  "author": "Rajeh Taher",
+  "author": "Danzzicikiwir",
   "main": "lib/index.js",
   "types": "lib/index.d.ts",
   "files": [
